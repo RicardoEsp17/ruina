@@ -1,7 +1,7 @@
 {
   "source": "API oficial de precios de carburantes del Gobierno de España",
   "startDate": "2026-10-10",
-  "updatedAt": "2026-11-28T01:11:42+01:00",
+  "updatedAt": "2026-11-28T23:33:54+01:00",
   "days": [
     {
       "date": "2026-10-11",
@@ -306,10 +306,10 @@
     },
     {
       "date": "2026-11-28",
-      "gas95": 1.496646,
-      "diesel": 1.728304,
-      "dieselPlus": 1.825988,
-      "stations": 11544
+      "gas95": 1.494789,
+      "diesel": 1.726545,
+      "dieselPlus": 1.824303,
+      "stations": 11542
     }
   ]
 }
